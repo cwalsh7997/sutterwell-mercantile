@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sutterwellmercantile.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85799-1.jpg</image:loc>
     </image:image>
@@ -90,11 +90,32 @@
     </image:image>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/dm-irmotion-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-1.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/shop</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85799-1.jpg</image:loc>
     </image:image>
@@ -182,10 +203,31 @@
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/dm-irmotion-1.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-1.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/shop-diecast</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85799-1.jpg</image:loc>
     </image:image>
@@ -231,7 +273,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/shop-carbide-burrs</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/burset4-1.jpg</image:loc>
     </image:image>
@@ -253,7 +295,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/shop-home-security</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-fruit-4pk-1.jpg</image:loc>
     </image:image>
@@ -283,44 +325,69 @@
     </image:image>
   </url>
   <url>
+    <loc>https://sutterwellmercantile.com/shop-massage-chairs</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-1.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://sutterwellmercantile.com/categories</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/about</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/contact</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/faq</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/shipping</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/returns</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/partners</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/privacy</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/terms</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-797f-mining-truck-copper-finish-commemorative-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85799-1.jpg</image:loc>
     </image:image>
@@ -333,7 +400,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-789-mining-truck-high-line-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85774-1.jpg</image:loc>
     </image:image>
@@ -352,7 +419,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-798-ac-mining-truck-high-line-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85671-1.jpg</image:loc>
     </image:image>
@@ -368,7 +435,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-797f-mining-truck-high-line-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85655-1.jpg</image:loc>
     </image:image>
@@ -381,7 +448,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-995-wheel-loader-high-line-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85716-1.jpg</image:loc>
     </image:image>
@@ -400,7 +467,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-md6250-rotary-blasthole-drill-high-line-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85581-1.jpg</image:loc>
     </image:image>
@@ -413,7 +480,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/kyosho-1-18-nissan-silvia-s15-khyzyl-saleem-yellow</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ksr18066y-1.jpg</image:loc>
     </image:image>
@@ -432,7 +499,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-d11t-dozer-antique-silver-commemorative-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85754-1.jpg</image:loc>
     </image:image>
@@ -451,7 +518,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-scraper-evolution-series-set-621k-and-d7-with-no-70-scraper</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85563-1.jpg</image:loc>
     </image:image>
@@ -464,7 +531,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/dcp-by-first-gear-1-64-peterbilt-589-with-lowboy-and-peterbilt-359-load-america-250</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/69-2348-1.jpg</image:loc>
     </image:image>
@@ -483,7 +550,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-kenworth-t880-with-trail-king-lowboy-and-cat-d11r-load</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85787-1.jpg</image:loc>
     </image:image>
@@ -499,7 +566,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/diecast-masters-1-50-cat-745-articulated-truck-weathered-series</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/85704-1.jpg</image:loc>
     </image:image>
@@ -518,7 +585,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/highway-61-1-18-1969-chevrolet-camaro-5-kyle-larson-hendrick-first-win-tribute</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/hwy-18053-1.jpg</image:loc>
     </image:image>
@@ -537,7 +604,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/acme-1-18-1965-shelby-gt350r-crazy-horse-usa-250-guardsman-blue</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/a1801895usa-1.jpg</image:loc>
     </image:image>
@@ -556,7 +623,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/8-piece-carbide-burr-set-1-4-in-shank-wooden-box</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/burset4-1.jpg</image:loc>
     </image:image>
@@ -566,7 +633,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/10-piece-carbide-burr-set-1-4-in-shank-3-8-and-1-2-in-heads-wooden-box</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/burset1-1.jpg</image:loc>
     </image:image>
@@ -582,7 +649,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/9-piece-carbide-burr-set-1-8-in-shank-1-4-in-heads-wooden-box</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/burset3-1.jpg</image:loc>
     </image:image>
@@ -598,7 +665,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/sl-7nf-aluminum-cut-carbide-burr-3-4-in-taper-with-radius-end-1-4-in-shank</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/sl7nf-1.jpg</image:loc>
     </image:image>
@@ -611,7 +678,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/12-piece-solid-carbide-burr-set-1-8-in-shank-wooden-box</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/burset2-1.jpg</image:loc>
     </image:image>
@@ -627,7 +694,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/sb-9-carbide-burr-cylindrical-with-end-cut-1-x-1-in-1-4-in-shank</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/sb9-1.jpg</image:loc>
     </image:image>
@@ -646,7 +713,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/mixed-fruit-can-diversion-safe-4-pack</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-fruit-4pk-1.jpg</image:loc>
     </image:image>
@@ -659,7 +726,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/dog-food-can-diversion-safe-4-pack</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-dogfood-4pk-1.jpg</image:loc>
     </image:image>
@@ -672,7 +739,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/book-diversion-safe-4-pack</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-book-4pk-1.jpg</image:loc>
     </image:image>
@@ -685,7 +752,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/wall-outlet-diversion-safe-4-pack</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-wall-4pk-1.jpg</image:loc>
     </image:image>
@@ -701,7 +768,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/locking-dictionary-book-safe-with-keys</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-lckbook-1.jpg</image:loc>
     </image:image>
@@ -717,7 +784,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/photo-frame-diversion-safe</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/ds-photo-1.jpg</image:loc>
     </image:image>
@@ -730,7 +797,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/portable-door-guard-98db-vibration-alarm-with-led-flashlight-4-pack</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/st-dg-4pk-1.jpg</image:loc>
     </image:image>
@@ -743,7 +810,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/barking-dog-alarm-motion-activated-with-remote-control</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/st-barkingdog-1.jpg</image:loc>
     </image:image>
@@ -756,7 +823,7 @@
   </url>
   <url>
     <loc>https://sutterwellmercantile.com/products/solar-dummy-security-camera-with-motion-activated-flashing-led</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/dm-irmotion-1.jpg</image:loc>
     </image:image>
@@ -765,6 +832,118 @@
     </image:image>
     <image:image>
       <image:loc>https://sutterwellmercantile.com/images/products/dm-irmotion-3.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-bs-02-full-body-zero-gravity-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-bs02-blk-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-mm350-2d-zero-gravity-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-mm350-blk-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-favor-27-3d-zero-gravity-sl-track-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-favor27-blk-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-ps5200-4d-zero-gravity-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5200-blk-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-ps5300-4d-zero-gravity-sl-track-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps5300-blk-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-ps6500-4d-zero-gravity-sl-track-massage-chair-brown</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6500-brn-4.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sutterwellmercantile.com/products/real-relax-ps6600-4d-zero-gravity-sl-track-massage-chair-black</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://sutterwellmercantile.com/images/products/rr-ps6600-blk-4.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
